@@ -12,7 +12,7 @@ Users upload an image via a web interface, which is processed through serverless
 - **Backend**: AWS Lambda functions triggered by API Gateway
 - **Recognition**: Amazon Rekognition for face matching
 - **Database**: DynamoDB to store employee info and attendance logs
-- **Authentication**: (Planned) AWS Cognito for secure login
+- **Authentication**: IAM roles and policies
 - **Monitoring**: AWS CloudWatch
 
 ---
@@ -43,3 +43,4 @@ Users upload an image via a web interface, which is processed through serverless
 - AWS Lambda + API Gateway  
 - DynamoDB for employee & attendance data  
 - Rekognition for facial recognition 
+
