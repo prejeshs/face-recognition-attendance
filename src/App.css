@@ -1,0 +1,97 @@
+.App {
+  margin: 2rem auto;
+  max-width: 600px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: #4b5563;
+  margin-bottom: 2rem;
+}
+
+/* File input */
+input[type="file"] {
+  margin: 1rem 0;
+  padding: 0.5rem;
+  border: 2px dashed #9ca3af;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: #2563eb;
+}
+
+/* Button */
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+/* Success / failure messages */
+.success {
+  margin-top: 1rem;
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.failure {
+  margin-top: 1rem;
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Image preview */
+img {
+  margin-top: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Attendance log table */
+table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+}
+
+th {
+  background-color: #f3f4f6;
+  color: #374151;
+  text-align: left;
+}
+
+td {
+  color: #111827;
+}
+
+td:last-child {
+  font-weight: bold;
+}
