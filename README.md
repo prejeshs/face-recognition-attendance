@@ -1,26 +1,45 @@
-Provides with a basic React application for building Facial recognition application on AWS using services like AWS Lambda,Amazon Rekognition,API Gateway,DynamoDB,S3.
+# Serverless Attendance System Using Face Recognition
 
-ARCHITECTURE DIAGRAM:  
+## 📖 Overview
+This project is a **real-time attendance system** that uses **AWS Rekognition** to identify employees and mark attendance.  
+Users upload an image via a web interface, which is processed through serverless AWS services.  
 
+---
 
-![image](https://github.com/Himanshu-Sangshetti/FaceRecognition-AWS/assets/104683257/698c032d-48e7-477f-994d-7d4b0352f8e9)
+## ⚙️ System Architecture
+- **Frontend**: React.js web app (hosted on S3)
+- **Storage**: Amazon S3 for visitor images
+- **Backend**: AWS Lambda functions triggered by API Gateway
+- **Recognition**: Amazon Rekognition for face matching
+- **Database**: DynamoDB to store employee info and attendance logs
+- **Authentication**: (Planned) AWS Cognito for secure login
+- **Monitoring**: AWS CloudWatch
 
+---
 
+## 🔄 Workflow
+1. User captures or uploads an image through the web app.  
+2. Image is uploaded to S3 via API Gateway.  
+3. Lambda triggers **Rekognition** to search against an employee collection.  
+4. If a match is found, attendance is logged in DynamoDB with a timestamp.  
+5. Frontend displays the authentication/attendance result.  
 
+---
 
+## 📊 Features
+- Face detection and recognition  
+- Attendance logging with timestamp  
+- Attendance status displayed on frontend  
+- Hosted as a static site on S3   
 
+---
 
-The walkthrough is provided in the below link:
+## 🚀 Deployment
+### Frontend
+- React app built with `npm run build`  
+- Deployed to **Amazon S3 static hosting**
 
-https://medium.com/@himanshusangshetty/building-facial-recognition-app-on-aws-using-rekognition-lambda-dynamodb-api-gateway-s3-a8586c5bf0bb
-
-
-
-
-
-
-
-PREVIEW:
-
-
-![image](https://github.com/Himanshu-Sangshetti/FaceRecognition-AWS/assets/104683257/c8a10473-ea75-4a62-b669-8bb3071e3558)
+### Backend
+- AWS Lambda + API Gateway  
+- DynamoDB for employee & attendance data  
+- Rekognition for facial recognition 
